@@ -1,4 +1,15 @@
-function PrimeComponentsMultipleInstances() {
-  return <div>080. PrimeComponentsMultipleInstances</div>;
+function User() {
+  return <p>данные юзера</p>;
 }
+
+const PrimeComponentsMultipleInstances = () => {
+  return (
+    <div>
+      <User />
+      <User />
+      <User />
+    </div>
+  );
+};
+
 export default PrimeComponentsMultipleInstances;
