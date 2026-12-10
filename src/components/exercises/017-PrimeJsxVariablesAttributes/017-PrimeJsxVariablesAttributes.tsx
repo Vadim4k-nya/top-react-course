@@ -1,4 +1,7 @@
-function PrimeJsxVariablesAttributes() {
-  return <div>017. PrimeJsxVariablesAttributes</div>;
-}
+const PrimeJsxVariablesAttributes = () => {
+  const attr = 'block';
+
+  return <div id={attr}>text</div>;
+};
+
 export default PrimeJsxVariablesAttributes;

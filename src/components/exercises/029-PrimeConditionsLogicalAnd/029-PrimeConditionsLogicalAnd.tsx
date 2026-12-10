@@ -1,4 +1,7 @@
-function PrimeConditionsLogicalAnd() {
-  return <div>029. PrimeConditionsLogicalAnd</div>;
-}
+const PrimeConditionsLogicalAnd = () => {
+  const isAuth = true;
+
+  return <div>{isAuth && <p>вы авторизованы</p>}</div>;
+};
+
 export default PrimeConditionsLogicalAnd;

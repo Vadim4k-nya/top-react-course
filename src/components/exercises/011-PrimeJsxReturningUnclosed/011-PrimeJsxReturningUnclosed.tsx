@@ -1,4 +1,5 @@
-function PrimeJsxReturningUnclosed() {
-  return <div>011. PrimeJsxReturningUnclosed</div>;
-}
+const PrimeJsxReturningUnclosed = () => {
+  return <input />;
+};
+
 export default PrimeJsxReturningUnclosed;

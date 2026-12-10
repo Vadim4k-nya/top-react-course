@@ -1,4 +1,11 @@
-function PrimeJsxReturningEmpty() {
-  return <div>012. PrimeJsxReturningEmpty</div>;
-}
+const PrimeJsxReturningEmpty = () => {
+  return (
+    <>
+      <input />
+      <input />
+      <input />
+    </>
+  );
+};
+
 export default PrimeJsxReturningEmpty;
